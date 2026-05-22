@@ -1,0 +1,6 @@
+{
+  "name": "CafeSpot",
+  "description": "Discover workspace-friendly specialty coffee shops in the CafeSpot District. Loop custom ambient focus sounds, take a neural AI taste matching quiz, and write local reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
